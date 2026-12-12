@@ -2,7 +2,7 @@
 
 **▶ Play in your browser: https://briandgtl.github.io/WIP-HOD-ENGINE-TEST/**
 
-The link runs the latest build of the `quest-conversion` branch. It needs no install, and it works with a keyboard, a touch screen or a controller.
+The link runs the latest build of the `main` branch. It needs no install, and it works with a keyboard, a touch screen or a controller.
 
 Quest is a voxel action role-playing game in a 32-bit pixel style, built on the Hills of Dowra engine. The player makes a Hero and sets out from Greywatch Keep across six zones: the grasslands, the Winterlands, autumn woods, the Haunted Hollow, dry grasslands and the cliffs. A day lasts 15 minutes and so does the night, when the dead rise.
 
