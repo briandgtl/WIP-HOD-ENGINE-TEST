@@ -1,4 +1,4 @@
-# ENGTEST: engine and art-direction briefing
+# Quest V1: engine and art-direction briefing
 
 **Audience:** an agent that will turn this sheep-herding game into a top-down, isometric-style fantasy RPG / adventure / looter.
 **Purpose of this document:** to explain *how this engine works* and *why it looks the way it does*, so that you can change what the game
@@ -6,7 +6,7 @@
 or UI re-skin guidance). The one look decision that is already made: **the final look is the engine's "32-bit" retro filter (`U.ret = 1`,
 a PlayStation-style frame) applied over everything else** (section 6). Judge your work with that filter on.
 
-All line numbers refer to `ENGTEST.html` in this repo (2,736 lines, about 414 KB) and will drift as you edit. Search for the
+All line numbers refer to `Quest V1.html` in this repo (2,736 lines, about 414 KB) and will drift as you edit. Search for the
 `// ---- ... ----` section headers instead of trusting a number.
 
 > **Update: the conversion has happened.** The game is now **Quest** (section 17). The sheep game (sections 9 and 16's flock and pen
@@ -17,7 +17,7 @@ All line numbers refer to `ENGTEST.html` in this repo (2,736 lines, about 414 KB
 
 ## 1. The engine in one page
 
-- **One file, no build step.** `ENGTEST.html` holds the CSS, the HTML (HUD, menus, primer), an inline SVG icon sprite and **one
+- **One file, no build step.** `Quest V1.html` holds the CSS, the HTML (HUD, menus, primer), an inline SVG icon sprite and **one
   `<script type="module">`** of about 2,300 very dense lines (it starts at line 423). Libraries come from jsDelivr through an import map (line 324): three.js
   **r185 WebGPU build** (`three`, `three/webgpu`, `three/tsl`, `three/addons/`), `three-mesh-bvh` 0.9.15, `meshoptimizer` 1.3.0
   (simplifier). Fonts come from Google Fonts. It needs a network connection (an offline single-file builder exists in the *other* repo,
@@ -43,7 +43,7 @@ All line numbers refer to `ENGTEST.html` in this repo (2,736 lines, about 414 KB
 ## 2. Repo contents and how to run it
 
 ```
-ENGTEST.html   the whole game
+Quest V1.html         the whole game
 index.html            tiny redirect to the game file (the filename has spaces)
 tutorial/*.jpg        8 screenshots shown by the how-to-play primer (cottage, crook, happy, home, shop, sundown, walk, welcome)
 ```
@@ -51,7 +51,7 @@ tutorial/*.jpg        8 screenshots shown by the how-to-play primer (cottage, cr
 Not in this repo (live in the original project): `README.md`, `tools/make-offline.py` (embeds every library and
 font into one ~6 MB file), and a separate iOS wrapper (`DowraiOS/`, own repo, its own copy of the game).
 
-**Run:** serve the folder and open it, for example `python3 -m http.server 8000` then `http://localhost:8000/ENGTEST.html`.
+**Run:** serve the folder and open it, for example `python3 -m http.server 8000` then `http://localhost:8000/Quest%20V1.html`.
 
 - **macOS quirk:** a `python http.server` cannot read folders under `~/Documents` (privacy permission error). Serve a *copy* from a scratch
   folder instead.
@@ -394,7 +394,7 @@ post chain are untouched; wolves reuse the collie's model and rig so they sit in
 
 ## 17. Quest: the game as it now is
 
-`ENGTEST.html` (about 3,150 lines, 460 KB) is now **Quest**, a fantasy RPG / adventure / looter. The engine (sections 1-8, 10-14) is
+`Quest V1.html` (about 3,150 lines, 460 KB) is now **Quest**, a fantasy RPG / adventure / looter. The engine (sections 1-8, 10-14) is
 unchanged in kind; what follows is the gameplay layer and the content that replaced the sheep game. Save key `quest-1` (plus `-name`,
 `-music`, `-fps`, `-rumble`, `-tutorial`). **The 32-bit retro look is on from the first frame** (`U.ret` starts at 1; R still cycles it).
 

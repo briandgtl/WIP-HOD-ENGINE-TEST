@@ -26,7 +26,7 @@ With a controller, the in-game how-to-play shows the matching buttons.
 
 ## Running it locally
 
-The game is one file, `ENGTEST.html`; `index.html` just forwards to it. Serve the folder over HTTP and open it, for example:
+The game is one file, `Quest V1.html`; `index.html` just forwards to it. Serve the folder over HTTP and open it, for example:
 
 ```bash
 python3 -m http.server 8000
